@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GravityBoost Digital — We launch brands into orbit with SEO, social media, PPC, content & email marketing that actually works." />
+  <title>GravityBoost Digital | Marketing That Defies Gravity</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════
+       FLOATING BACKGROUND SHAPES (physics-animated via JS)
+       ═══════════════════════════════════════════════════ -->
+  <div class="floating-shapes" aria-hidden="true">
+    <span class="shape shape--circle shape--1"></span>
+    <span class="shape shape--square shape--2"></span>
+    <span class="shape shape--circle shape--3"></span>
+    <span class="shape shape--triangle shape--4"></span>
+    <span class="shape shape--circle shape--5"></span>
+    <span class="shape shape--square shape--6"></span>
+    <span class="shape shape--circle shape--7"></span>
+    <span class="shape shape--triangle shape--8"></span>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       NAVBAR — Sticky
+       ═══════════════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <!-- Rocket emoji as a quick brand icon -->
+        <span class="navbar__logo-icon">🚀</span>
+        <span class="navbar__logo-text">GravityBoost</span>
+      </a>
+
+      <button id="nav-toggle" class="navbar__toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul id="nav-menu" class="navbar__menu">
+        <li><a href="#hero" class="navbar__link">Home</a></li>
+        <li><a href="#services" class="navbar__link">Services</a></li>
+        <li><a href="#why-us" class="navbar__link">Why Us</a></li>
+        <li><a href="#testimonials" class="navbar__link">Testimonials</a></li>
+        <li><a href="#about" class="navbar__link">About</a></li>
+        <li><a href="#contact" class="navbar__link navbar__link--cta">Let's Talk</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════════════ -->
+  <header id="hero" class="hero">
+    <div class="container hero__content">
+      <p class="hero__tag animate-on-scroll">Digital Marketing That Defies Gravity</p>
+      <h1 class="hero__headline animate-on-scroll">
+        We Launch Brands<br />
+        <span class="gradient-text">Into Orbit.</span>
+      </h1>
+      <p class="hero__sub animate-on-scroll">
+        SEO, social media, PPC, content — all the fuel your business needs to break through the noise and skyrocket growth. No fluff, just results.
+      </p>
+      <div class="hero__actions animate-on-scroll">
+        <a href="#contact" class="btn btn--primary">Get Started</a>
+        <a href="#services" class="btn btn--outline">Our Services</a>
+      </div>
+
+      <!-- Decorative orbit rings -->
+      <div class="hero__orbit" aria-hidden="true">
+        <div class="orbit orbit--1"></div>
+        <div class="orbit orbit--2"></div>
+        <div class="orbit orbit--3"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════
+       SERVICES
+       ═══════════════════════════════════════════════════ -->
+  <section id="services" class="section services">
+    <div class="container">
+      <p class="section__tag animate-on-scroll">What We Do</p>
+      <h2 class="section__title animate-on-scroll">
+        Services That Move the&nbsp;<span class="gradient-text">Needle</span>
+      </h2>
+      <p class="section__subtitle animate-on-scroll">
+        We don't do cookie-cutter campaigns. Every strategy is crafted to fit <em>your</em> business.
+      </p>
+
+      <div class="services__grid">
+        <!-- Card 1 — SEO -->
+        <div class="card animate-on-scroll" data-tilt>
+          <div class="card__icon">🔍</div>
+          <h3 class="card__title">SEO</h3>
+          <p class="card__text">Get found on Google — and stay there. We optimise everything from technical SEO to content so that search engines (and humans) love your site.</p>
+        </div>
+
+        <!-- Card 2 — Social Media Marketing -->
+        <div class="card animate-on-scroll" data-tilt>
+          <div class="card__icon">📱</div>
+          <h3 class="card__title">Social Media Marketing</h3>
+          <p class="card__text">Scroll-stopping content, community building, and paid amplification across every platform your audience hangs out on.</p>
+        </div>
+
+        <!-- Card 3 — PPC Advertising -->
+        <div class="card animate-on-scroll" data-tilt>
+          <div class="card__icon">💰</div>
+          <h3 class="card__title">PPC Advertising</h3>
+          <p class="card__text">Google Ads, Meta Ads, LinkedIn Ads — we manage your budget like it's our own and squeeze every drop of ROI from every click.</p>
+        </div>
+
+        <!-- Card 4 — Content Marketing -->
+        <div class="card animate-on-scroll" data-tilt>
+          <div class="card__icon">✍️</div>
+          <h3 class="card__title">Content Marketing</h3>
+          <p class="card__text">Blogs, videos, infographics, whitepapers — we create content that builds trust, drives traffic, and turns readers into customers.</p>
+        </div>
+
+        <!-- Card 5 — Email Marketing -->
+        <div class="card animate-on-scroll" data-tilt>
+          <div class="card__icon">📧</div>
+          <h3 class="card__title">Email Marketing</h3>
+          <p class="card__text">Automated flows, newsletters, and drip sequences that land in the inbox (not spam) and keep your audience coming back for more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       WHY CHOOSE US
+       ═══════════════════════════════════════════════════ -->
+  <section id="why-us" class="section why-us">
+    <div class="container">
+      <p class="section__tag animate-on-scroll">Why GravityBoost?</p>
+      <h2 class="section__title animate-on-scroll">
+        Why Brands Trust Us to<br /><span class="gradient-text">Defy Gravity</span>
+      </h2>
+
+      <div class="benefits__grid">
+        <!-- Benefit 1 -->
+        <div class="benefit animate-on-scroll">
+          <div class="benefit__icon">⚡</div>
+          <h3 class="benefit__title">Lightning-Fast Results</h3>
+          <p class="benefit__text">We move fast. You'll start seeing measurable improvements within the first 30 days — not 6 months down the road.</p>
+        </div>
+        <!-- Benefit 2 -->
+        <div class="benefit animate-on-scroll">
+          <div class="benefit__icon">🎯</div>
+          <h3 class="benefit__title">Data-Driven Decisions</h3>
+          <p class="benefit__text">Every dollar, every post, every keyword — backed by real data and A/B tested to make sure we're always improving.</p>
+        </div>
+        <!-- Benefit 3 -->
+        <div class="benefit animate-on-scroll">
+          <div class="benefit__icon">🤝</div>
+          <h3 class="benefit__title">Transparent & Honest</h3>
+          <p class="benefit__text">No jargon, no hidden fees, no vanity metrics. You'll always know what we're doing and why — in plain English.</p>
+        </div>
+        <!-- Benefit 4 -->
+        <div class="benefit animate-on-scroll">
+          <div class="benefit__icon">🚀</div>
+          <h3 class="benefit__title">Built to Scale</h3>
+          <p class="benefit__text">Whether you're a scrappy startup or an established brand, our strategies grow with you — never holding you back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       TESTIMONIALS — JS Carousel
+       ═══════════════════════════════════════════════════ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <p class="section__tag animate-on-scroll">Love Letters</p>
+      <h2 class="section__title animate-on-scroll">
+        What Our Clients <span class="gradient-text">Say</span>
+      </h2>
+
+      <div class="carousel animate-on-scroll">
+        <div class="carousel__track" id="carousel-track">
+          <!-- Slide 1 -->
+          <div class="carousel__slide">
+            <div class="testimonial-card glass">
+              <p class="testimonial-card__text">"GravityBoost completely transformed our online presence. Within 3 months our organic traffic jumped 240 % and leads doubled. These folks are the real deal."</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">SK</div>
+                <div>
+                  <strong>Sara Kim</strong>
+                  <span>CEO, BrightPath SaaS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel__slide">
+            <div class="testimonial-card glass">
+              <p class="testimonial-card__text">"We tried three agencies before finding GravityBoost. The difference? They actually listen, adapt, and deliver results — not just pretty reports."</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">JM</div>
+                <div>
+                  <strong>James Moreno</strong>
+                  <span>Founder, UrbanBrew Coffee</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel__slide">
+            <div class="testimonial-card glass">
+              <p class="testimonial-card__text">"Our ROAS went from 1.8x to 5.2x in the first quarter. The PPC team is ridiculously good — we've never seen numbers like this."</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">AP</div>
+                <div>
+                  <strong>Anita Patel</strong>
+                  <span>CMO, FitVerse</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="carousel__slide">
+            <div class="testimonial-card glass">
+              <p class="testimonial-card__text">"They made email marketing cool again. Open rates are up 60 %, click-through rates doubled, and our revenue from email alone covers their fee. No-brainer."</p>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">RL</div>
+                <div>
+                  <strong>Ryan Lee</strong>
+                  <span>Head of Growth, NomNom</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="carousel__controls">
+          <button id="carousel-prev" class="carousel__btn" aria-label="Previous testimonial">&#10094;</button>
+          <div class="carousel__dots" id="carousel-dots"></div>
+          <button id="carousel-next" class="carousel__btn" aria-label="Next testimonial">&#10095;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       ABOUT US
+       ═══════════════════════════════════════════════════ -->
+  <section id="about" class="section about">
+    <div class="container about__inner">
+      <div class="about__text animate-on-scroll">
+        <p class="section__tag">Our Story</p>
+        <h2 class="section__title">
+          Born From a Simple <span class="gradient-text">Frustration</span>
+        </h2>
+        <p>
+          We started GravityBoost because we were tired of the same old agency song-and-dance: big promises, bigger invoices, and dashboards full of metrics that don't actually mean anything.
+        </p>
+        <p>
+          So we built something different — a lean, hungry team of marketers, creatives, and data nerds who genuinely care about your bottom line. We treat every client's budget like our own, obsess over ROI, and celebrate your wins as loud as you do.
+        </p>
+        <p>
+          From a two-person side-hustle to a full-service digital partner trusted by brands worldwide — our gravity-defying journey is just getting started. 🚀
+        </p>
+      </div>
+      <div class="about__visual animate-on-scroll">
+        <div class="about__card glass">
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="150">0</span>+
+            <span class="about__stat-label">Happy Clients</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="12">0</span>+
+            <span class="about__stat-label">Team Members</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="4">0</span>
+            <span class="about__stat-label">Years in Business</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-count="98">0</span>%
+            <span class="about__stat-label">Client Retention</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       CONTACT SECTION
+       ═══════════════════════════════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section__tag animate-on-scroll">Say Hello</p>
+      <h2 class="section__title animate-on-scroll">
+        Ready to <span class="gradient-text">Lift Off?</span>
+      </h2>
+      <p class="section__subtitle animate-on-scroll">
+        Drop us a message and we'll get back to you faster than a Google algorithm update.
+      </p>
+
+      <form id="contact-form" class="contact__form glass animate-on-scroll" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Tony Stark" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="tony@starkindustries.com" required />
+        </div>
+        <div class="form-group">
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service">
+            <option value="" disabled selected>Pick one…</option>
+            <option value="seo">SEO</option>
+            <option value="social">Social Media Marketing</option>
+            <option value="ppc">PPC Advertising</option>
+            <option value="content">Content Marketing</option>
+            <option value="email">Email Marketing</option>
+            <option value="all">All of the Above!</option>
+          </select>
+        </div>
+        <div class="form-group form-group--full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message 🚀</button>
+        <p id="form-success" class="form-success" hidden>Thanks! We'll be in touch shortly. 🎉</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo">
+          <span class="navbar__logo-icon">🚀</span>
+          <span class="navbar__logo-text">GravityBoost</span>
+        </a>
+        <p class="footer__tagline">Marketing that defies gravity — and expectations.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">SEO</a></li>
+          <li><a href="#services">Social Media</a></li>
+          <li><a href="#services">PPC Ads</a></li>
+          <li><a href="#services">Content</a></li>
+          <li><a href="#services">Email</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 GravityBoost Digital. All rights reserved.</p>
+      <p>Designed with ☕ and a little defiance of physics.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
